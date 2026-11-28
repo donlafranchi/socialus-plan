@@ -10,6 +10,7 @@
 > **97 older decisions carry no tag yet and are not listed** — tagging is required from
 > 2026-09-21 onward. Absent here is not the same as not binding.
 
+- **2026-11-28** · [for now] · recognition, open-your-town, markets — Outreach points give clout only: points, a rank, a Founder badge and an opt-in board; no money and no promise of future value. The people who help a community grow can become its Founders. Recognition will later cover all kinds of contributions, not only bringing people in (planning/scenario-F122.md)
 - **2026-11-27** · [for now] · posting, member-posts, copy, safety — The posting reminder that asks members to leave out children, pets and anyone who can't speak up for themselves is removed from every composer. In its place, one line: posting anything illegal, abusive or harmful is taken very seriously and leads to action against the account (draft words, [public-is-draft]). It appears wherever a member posts, the member-post composer included (planning/scenario-F080.md)
 - **2026-11-27** · [for now] · terms, copy — "Every member is a real person with a real phone." goes in the Terms; where else it appears is the PM's to choose (planning/scenario-F081.md)
 - **2026-11-27** · [for now] · roadmap — The Support page ships after the Sacramento beta, not for it (planning/scenario-F110.md)

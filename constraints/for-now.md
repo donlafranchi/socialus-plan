@@ -117,6 +117,7 @@
 - **2026-10-30** — Every view opens with the timely items it matches from the Pages and people the member follows, then one quiet end line, then widens to everything else that matches. No chips or pills (planning/scenario-F121.md)
 - **2026-10-30** — Timely posts leave the shelves and lists at a shelf life set by kind (#230 §4); they stay on their Page under Past and in search. Shelf life is when a post ends; staleness (the 2026-09-15 90 days) is when a Page goes quiet, and still only sorts last (planning/scenario-F121.md)
 - **2026-10-30** — Shelves are rows of data, tested by rotating their order per member per day and judged on a weekly scoreboard, not by a bandit, until traffic supports one (planning/scenario-F121.md)
+- **2026-11-28** — Outreach points give clout only: points, a rank, a Founder badge and an opt-in board; no money and no promise of future value. The people who help a community grow can become its Founders. Recognition will later cover all kinds of contributions, not only bringing people in (planning/scenario-F122.md)
 - **2026-11-10** — An overturned decision is kept with status retired and a pointer to the newer one, never deleted. [for now] (planning/scenario-F125.md)
 - **2026-11-10** — Outside agents are served from a published snapshot of public records, never from the live store. [for now] (planning/scenario-F125.md)
 - **2026-11-10** — Nothing in the store is written for one model or agent; many models will use it, and each record says what is true or wanted, never which agent it is for. [for now] (planning/scenario-F125.md)
