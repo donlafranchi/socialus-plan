@@ -111,7 +111,7 @@ The PM, 2026-11-12: no change now. The photos stay; the icon idea is parked in I
 
 ## Your calls, most-unblocking first
 
-1. **The reward for bringing people in.** F076 (2026-09-14) says no referral mechanic; your words today ask for a reward. Newer wins once you confirm.
+1. **The reward for bringing people in.** *Answered 2026-11-28: A, clout only (the PM; F122 § Rulings).* F076 (2026-09-14) says no referral mechanic; your words today ask for a reward. Newer wins once you confirm.
    - **A (recommended): recognition only,** as F118 ruled on 2026-10-31. A Founder badge per market, "Brought in by" on the welcome, and a board for those who opt in. Costs nothing, can't be bought, and needs no counsel.
    - **B: A, plus a founding-neighbor credit** recorded in the invite log. A later member-benefit program could honour it, co-op style, with no promise now. It needs socialus-legal before any wording, because "a share of future benefit" can read as an investment.
    - **C: cash or account credit per claimed Page,** like Dropbox. It needs the company and counsel first, and it draws people who chase claims instead of real stories.
