@@ -12,6 +12,49 @@ Every entry since 2026-09-12 carries: **a date and who it came from** (an ownerl
 
 ## Added under the house rules
 
+### Out of one, many: 100,000 Amazons (2026-11-27, the PM)
+
+Give local businesses a fair chance to compete with the big apps, like DoorDash, Uber and Airbnb, with the customers and the money staying local.
+
+*The PM, 2026-11-27:* "I want it to be more aligned with giving local players a chance to compete." "I want it in the store. Nothing should be locked in." Locals run their own small versions of those businesses and can grow them into fleets; they own their brand and customer relationship; SocialUs is the market and the trust layer. Nothing here is decided or ranked.
+
+Its parts, each an open idea of its own below: a small transaction fee; a widget library; an agent that sets up the shop; a trust layer. It is approached in layers, smallest first, each unlocked by data from the one before: each layer is a condition with no threshold set. Money in it answers to the settled never-extractive principle (PH-0027), linked, not restated.
+
+**What would make it real:** the PM picks a first feature to build under it.
+
+[open-question owner=don raised=2026-11-27] When could a transaction fee come, given purchasing is deferred (D-0240)?
+[open-question owner=don raised=2026-11-27] Is there a verification floor for operators, given no stronger verification is being built (D-0087)?
+[open-question owner=don raised=2026-11-27] Which layer comes first?
+[open-question owner=don raised=2026-11-27] Which trust signals, if any, are public?
+
+*Analysis, agent:* ideas already in the store that may become its parts: inventory import (CO-0040), vouching (CO-0042), two-way ratings (CO-0036), evidence of deceit (CO-0032), a private honesty signal (CO-0076), the cooperative engine (CO-0018).
+
+### A small transaction fee, cheaper than the big apps (2026-11-27, the PM)
+
+Part of Out of one, many: 100,000 Amazons. A direction raised, not decided: a small fee on a transaction, cheaper than the big apps charge.
+
+**What would make it real:** the PM picks selling through SocialUs as a layer to build.
+
+### A widget library members improve and share (2026-11-27, the PM)
+
+Part of Out of one, many: 100,000 Amazons. A direction raised, not decided: shop widgets that members improve and share with each other.
+
+**What would make it real:** the PM picks a first widget to build.
+
+*Analysis, agent:* the front door already plans a fixed library of tested widgets (CN-0010).
+
+### An agent that interviews a seller and sets up the shop (2026-11-27, the PM)
+
+Part of Out of one, many: 100,000 Amazons. A direction raised, not decided: an agent asks a seller about their business and sets up their shop.
+
+**What would make it real:** the PM picks shop setup as a layer to build.
+
+### A trust layer members power (2026-11-27, the PM)
+
+Part of Out of one, many: 100,000 Amazons. A direction raised, not decided: trust that costs more to fake than it pays, leaning hybrid, a basic verification floor with community vouching on top.
+
+**What would make it real:** the PM picks how a new operator earns trust.
+
 ### Posts by people without an organization (2026-11-26, the PM)
 
 *The PM, 2026-11-26:* a post is a mechanism for Pages and, newly, for people who don't have an organization or entity, as a way to ask or offer something to the community. This will need to get built at some point.
@@ -37,6 +80,7 @@ Every entry since 2026-09-12 carries: **a date and who it came from** (an ownerl
 
 **Analysis (agent):**
 - Builds on D-0165, D-0288, F106 and `business-jurisdiction.md`; overlaps `planning/briefs/who-is-local-here-2026-11-23.md` (CO-0071, CO-0072): reconcile first. Report handling is D-0073 and D-0327.
+- Owner tools (Don, 2026-11-26): how an owning entity (private equity, foreign owner) and the person behind a Page are shown is up to the Page owner. SocialUs needs to give owners tools to show who they are and that they are local, preferably by introducing themselves on their Page. A concept without a mechanism; overlaps CO-0071 Know your Page owner.
 - Levels sketch: says (owner declares), confirmed (locals or a public record), proven (rebate paid).
 - Risk before it affects ranking: a hidden score the owner cannot see or contest touches member trust and legal exposure.
 
