@@ -55,6 +55,19 @@ Part of Out of one, many: 100,000 Amazons. A direction raised, not decided: trus
 
 **What would make it real:** the PM picks how a new operator earns trust.
 
+### Founders mean something in real life (2026-11-28, the PM)
+
+*The PM, 2026-11-28:* "The point is to try to make it mean something in real life and not just in the app." Recognition for the people who help a community grow (F122; ruled clout only, no money and no promise) should show up offline too. Directions, none decided:
+- Founders are invited to their market's opening event.
+- A physical Founder mark: a window sticker or plaque for businesses, a card or pin for members, made with the launch campaign's "Find us here" stickers.
+- Founders named on their market's page.
+- A voice in their community's say: communities have a say in what happens in their own communities, not control of the platform (entity principle 2; wording to check with socialus-legal).
+- A shout-out from local press or the city council at opening.
+
+**What would make it real:** the PM picks one for Sacramento's opening.
+
+*Analysis, agent:* precedents: Nextdoor's founding members and Leads, Yelp Elite events, Kickstarter backer credits, co-op founding-member walls, Waze area managers. None of these involves money; a mark or an invitation can't be read as a promise of value.
+
 ### Posts by people without an organization (2026-11-26, the PM)
 
 *The PM, 2026-11-26:* a post is a mechanism for Pages and, newly, for people who don't have an organization or entity, as a way to ask or offer something to the community. This will need to get built at some point.
