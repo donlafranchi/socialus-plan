@@ -1,6 +1,6 @@
 > **SETTLED — do not re-raise:** wealth circulates here, it is never extracted — the many benefit, not a few, and that is the only test any money decision has to pass. Monetization is open to any mechanism that passes it (fees, dues, a producer-sales cut, advertising, anything). The platform takes only what it needs to run and gives back the rest to the communities that generated it. Who is paid what, ownership, and incorporation stay open. Priority order: `product/foundation/monetization.md`.
 
-# Beta · beta runs until April 2027 · criterion roll-up: 302/501 criteria met (60%), checked 198, reviewed 136, smoked 0, PM looked 0 across 52 features, 4 red, 0 reports stale · Issues closed 155/191 (alongside, not the headline) · updated 2026-11-29 09:26 PT
+# Beta · beta runs until April 2027 · criterion roll-up: 302/501 criteria met (60%), checked 198, reviewed 136, smoked 0, PM looked 0 across 52 features, 4 red, 0 reports stale · Issues closed 155/191 (alongside, not the headline) · updated 2026-11-29 11:37 PT
 
 **The dashboard is a web page: [https://socialus-plan-dashboard.pages.dev/](https://socialus-plan-dashboard.pages.dev/)** (generated daily; also `dashboard/status-dashboard.html`). This file only points to it.
 
@@ -21,7 +21,7 @@
 - Risks and deadlines: 6 due soon
 - Agent safety: 1 things agents removed or weakened
 
-**How fast it feels: Red** (7 member screen(s) red, 2 amber); slowest: Header → Explore [settled] 4909 ms, Creator: own Page → edit [settled] 1197 ms, You → Following list [settled] 711 ms
+**How fast it feels: Red** (6 member screen(s) red, 3 amber); slowest: Header → Explore [settled] 3210 ms, Creator: own Page → edit [settled] 2945 ms, Explore card → Page (member) [settled] 2630 ms
 
 ## Your to-do (19)
 
