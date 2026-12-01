@@ -22,7 +22,7 @@ One line per doc, then the settled rules with no rationale attached — read the
 - No impersonal Business entity in the data model, ever.
 - A Person makes Items; a brand name is a label, not a record that owns anything.
 - A cooperative = a business Group with multiple owner-role members, not a new entity type.
-- No ranking of people — a review is of the treatment, never a single score or leaderboard.
+- A review is of the treatment, never a single score.
 - Groups are started/joined/dissolved by members only — never auto-assigned, never corporately owned.
 - Deeper infrastructure (banking, insurance) spins off to separate federated platforms, never absorbed.
 
