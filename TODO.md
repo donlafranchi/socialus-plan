@@ -43,6 +43,7 @@ Agents' part, all milestoned for Jan 6: phone sign-up, new accounts start small,
 9. **After the waitlist and the chat-first first slice: shop by your values and the blue dot, pick the first slice.** [Brief](planning/briefs/shop-by-your-values-2026-11-21.md)
 10. **Who is local here?: pick the first slice** for showing the person behind a Page (A recommended: the owner's card with up to three pasted clips). [Brief](planning/briefs/who-is-local-here-2026-11-23.md)
 11. **After January 6: pick how we prove our costliest promises** (A recommended: random-sequence tests on sign-up and bans, no new plugin). [Review](planning/research/proving-promises-2026-11-26.md)
+12. **Notifications review 2026-12: no change proposed, nothing to decide** (zero sends in the last four weeks, so no turn-off signal). Open the link and say yes or no. [Issue](https://github.com/donlafranchi/socialus-web/issues/1565)
 
 Low priority: in Cloudflare, delete the leftover Worker named socialus-plan-dashboard.
 
