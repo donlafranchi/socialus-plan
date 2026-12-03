@@ -4,11 +4,11 @@
   "object": "schema: reports.reviewed_at/reviewed_by_member_id/outcome duplicate report_decisions",
   "severity": "WARN",
   "source": "project / socialus-web",
-  "decision": "2026-09-17",
+  "decision": "2026-12-02",
   "evidence": "socialus-web#152, migration 20260917210000_report_decisions_reversible.sql",
-  "why": "report_decisions is append-only and authoritative; those three columns are a projection of its latest row, written in the same transaction. Kept because three things already read them — the queue's 'where reviewed_at is null', the reports_review_is_complete constraint, and report.create's open-report cap. Rewriting all three was a larger blast radius than the launch blocker deserved.",
+  "why": "report_decisions is append-only and authoritative; those three columns are a projection of its latest row, written in the same transaction. Kept because three things already read them \u2014 the queue's 'where reviewed_at is null', the reports_review_is_complete constraint, and report.create's open-report cap. Rewriting all three was a larger blast radius than the launch blocker deserved. Renewed 2026-12-02 (Dispatch, for the PM): still one writer, so the projection can't drift yet. The cleanup (readers move to report_decisions, the three columns go) must land after the beta opens and before helpers start reviewing reports, because delegated reviewers add writers. Not ticketed yet, by Dispatch's call.",
   "cost_if_forgotten": "Two sources of truth drift. A write path that updates the decisions log and forgets the projection leaves a report invisible in the queue or double-counted against a reporter's cap, and the bug looks like a UI fault rather than a schema one.",
-  "revisit_if": "ANY of: a third writer of report_decisions appears; delegated reviewers land (more writers, more chances to drift); the queue shows a report whose status disagrees with its history; or 2026-11-30 passes.",
+  "revisit_if": "ANY of: a third writer of report_decisions appears; delegated reviewers are scheduled (the cleanup must land first); the queue shows a report whose status disagrees with its history; or 2027-03-01 passes.",
   "owner": "code",
-  "review_by": "2026-11-30"
+  "review_by": "2027-03-01"
 }
