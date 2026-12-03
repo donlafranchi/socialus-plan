@@ -49,6 +49,121 @@ He also names the bottleneck we will hit. Once making things is easy, the hard p
 | **A small transaction fee** | The money path is a part of the description too. Credentials stay with the member, and SocialUs never holds them (claim 5) |
 | **The whole: 100,000 Amazons** | Each local's business is one small addressable program, many of them, forked from each other and improved locally. That is the network Sam describes, run for locals |
 
+## Every idea he names, explained, and what it could mean for SocialUs
+
+*The PM, 2026-12-02:* "I want all of his other insights too for how we build the platform going forward." Each idea below has three parts: what it is in plain words, what it could mean here, and when. "After beta" means a candidate after January 6. Nothing here is decided.
+
+### 1. How software gets described
+
+**Declarative programming (1:37–2:31).** There are two ways to get something done. *Imperative* is a recipe: do this, then this, then this. *Declarative* is a picture of the result: "there should be a website, a database and a nightly backup", and a tool works out the steps and fixes any drift. Spreadsheets are declarative: you write `=A1+B1` and never say when to recalculate. Infrastructure as code made servers declarative, and Sam wants everything to be.
+- *For SocialUs:* this is the heart of option A. A member describes the end state ("I deliver within 3 miles, 10 to 6, $5 fee") and the platform makes it so, and keeps it so when something changes.
+- *When:* the design principle now, a build after beta.
+
+**Vertical integration (4:04–5:21).** Like Tesla building the whole car in one factory: one framework from servers to screens, rather than a dozen tools glued together. Because one tool sees everything, it can check that everything fits.
+- *For SocialUs:* the shop description, the screens it generates, its rules and its money path should be one thing, not four that drift apart.
+- *When:* a principle for the "Out of one, many" design.
+
+**"If it compiles, it's sound" (5:21–5:56).** A compiler is the checker that runs before anything goes live. Alchemy pushes so much into it that a missing permission or setting becomes an error before deploy, not a 2 a.m. surprise. Its access rules are least privilege by construction: each piece gets exactly the access its code uses, and no more.
+- *For SocialUs:* "member data is never shown beyond what the member chose" could, one day, be checked before deploy instead of tested after.
+- *When:* watch.
+
+**Local is the same as live (6:39–7:44).** The program runs identically on a laptop, in a preview and in production, so an agent tests the real thing. Twenty agents can each run their own copy at once.
+- *For SocialUs:* we already give each PR a preview. The gap is that our database and outside services can't be copied that cheaply.
+- *When:* after beta.
+
+**Anything with an API is a building block (8:31–10:25, 38:24–39:20).** Every outside service (payments, email, maps, banks) becomes a piece with the same shape. An automated loop reads each vendor's API description, generates the piece, and finds where the vendor's own description is wrong. Sam keeps a "wall of shame" of vendor errors, and the loop has covered all of AWS.
+- *For SocialUs:* a local's business might plug in their payment processor, booking tool or delivery app as uniform pieces.
+- *When:* watch.
+
+**Layers you can swap (11:04–14:47).** Build in layers and swap the bottom one in one line, for example a cheap database in development and a sturdier one in production, or one cloud for another. Above that sits a layer that describes the app only in business terms.
+- *For SocialUs:* "nothing locked in" at the platform level too. A described business shouldn't care what it runs on.
+- *When:* a principle.
+
+### 2. Durable Objects: one little live program per thing
+
+**What they are (15:37–19:00).** Picture each shop, Page or member having its own tiny, always-available program in the cloud, with its own name, its own memory and a live connection. There is exactly one copy of it in the world, so two people can never change it at the same moment and corrupt it. It sleeps when nobody is using it and costs nothing then (Cloudflare calls this hibernation). You can have millions.
+
+**Why it's different.** Today a typical app is one big server plus one big database, and every request queues through it. Keeping things in order across many users ("did two people just book the last slot?") is the hard part of distributed systems. With one program per thing, each thing keeps its own order, naturally.
+
+**What gets built on them.** Long-running steps that survive crashes, live rooms, and agents: an agent that runs for hours is simply one of these little programs you can talk to. Cloudflare invented the idea; Rivet and Effect Cluster offer open versions.
+
+- *For SocialUs:* a Page is already "an organizing entity for something that needs more than one of anything", which is exactly the shape. Uses:
+  - each Page's shop as its own little program, keeping its bookings and orders in order;
+  - a live room per event for check-ins and chat;
+  - a standing agent per Page that answers customers while the owner sleeps;
+  - each member's own assistant.
+- *When:* after beta, the first time a Page needs its own always-on agent or a live room. Rivet is the closest fit to our host.
+
+### 3. Functional programming and "effects"
+
+**Functional programming in plain words (26:05–27:02, 55:04–55:30).** Write software as pure functions: same input, same output, every time, and nothing touched on the side. A function that works out a delivery fee from a distance is pure. A function that also quietly emails the customer is not. Pure pieces can be tested in isolation, combined like Lego, and reasoned about with certainty.
+
+**Effects (24:19–26:40, 28:00–29:03).** The messy parts (calling a payment service, writing to a database, retrying when the network fails) are described as values that a runtime carries out, rather than done immediately. Because they are descriptions, the system knows every way a step can fail, can retry it safely, and records what happened for free. Effect is the TypeScript library that does this.
+
+**Why now (25:39–26:40).** These methods were known for decades but too hard for most programmers, so tools aimed at the average person. Agents don't mind hard; they mind ambiguity. The rigorous way is now the cheap way.
+
+- *For SocialUs:* the rules of a member's business ("deposits are refundable up to 24 hours before") are naturally pure functions. Write them that way and they can be checked, shown to the member in plain words, and copied safely into someone else's fork.
+- *When:* the rules layer of option A; a full rewrite is a watch.
+
+### 4. Verifiable business patterns
+
+**Domain-driven design (19:04–20:30, 47:27–48:10).** Model the software in the business's own words: *orders, deposits, refunds, a regular customer*. No *tables, queues, servers*. The business owner and the software speak the same language.
+
+**Behaviour tests: given / when / then (19:29–19:52, 46:26–46:41).** Each rule is a short story. *Given* a customer has $80 credit, *when* they order $100, *then* the order is refused. Agents write these well and people read them easily. Alchemy Domain turns such stories into the running program and its tests at once.
+
+**State machines (46:41–47:14).** A business process as a fixed set of states and allowed moves. An order goes *requested → accepted → ready → picked up*, or *cancelled*, never from *picked up* back to *requested*. Nothing outside the drawn moves can happen.
+
+**Formal proof (45:55, 46:41–47:14).** Because a state machine is small and exact, a proof tool (he names Lean) can check every possible path, not just the ones a test thought of. Then that rule needs no tests: it is proven. Our 2026-11-26 proving-promises note reached the same place by another road.
+
+- *For SocialUs:* this is how a member's shop earns trust that's hard to fake. Each shop's policies are stories; its process is a state machine; the platform checks the shop runs as it says; the member reads their rules in plain words.
+- *For our own rulings:* a ruling could carry its own given/when/then story, extending our fail-first checks.
+- *When:* the core of option A, after beta.
+
+### 5. How agents should build
+
+**Judge tools by how verifiable they are (26:47–27:42).** Not by how short or familiar the code is. A tool that looks strange to people is now a positive signal if machines can check it (54:19–54:27).
+
+**Push checks upstream (45:09–46:11).** The cheapest check is the compiler. Then fast tests, then an agent clicking through the app, and CI last as the final gate. Turn whole kinds of bugs into compile errors.
+
+**Conventions and one file, one test (33:46–34:37).** Strict file and naming conventions, as in Rails and Next.js, so every agent knows where things go. His whole workflow: ask an agent to reproduce the problem as a failing test, fix it and open a PR, with an agents file and skills supplying the rest. This is our method already.
+
+**Never give agents secrets (23:26–24:14, 32:08–33:18).** Agents reach outside services through a proxy that adds the key on the way out, so the agent never sees it. Own that proxy yourself, because vendors are being hacked.
+
+**Sandboxes, and filesystems as sandboxes (30:30–32:08).** Agents work in throwaway machines. Archil's twist: a filesystem where each command gets exactly the computing power it needs, instead of a fixed-size machine.
+
+**CI should take seconds (42:19–44:36).** Today every check reinstalls everything. Boot from a ready-made, already-built snapshot instead. Record-high npm downloads are a symptom of that waste.
+
+**Change is cheap now (27:52–28:00).** People resisted change; agents don't. Rewrites that were unthinkable are now ordinary.
+
+- *For SocialUs:* we already do TDD, fail-first checks, a preview per PR and skills. The gaps worth taking after beta: keys kept from agents, checks pushed earlier, faster CI.
+
+### 6. Self-improving, forkable systems
+
+**The factory builds itself (39:34–40:16, 51:44–52:00).** Build the system that builds the product with the same tool, so the factory can itself be forked, deployed, tested and upgraded. Then it improves itself.
+
+**The new bottleneck is judgment (34:46–36:34).** Building is now easy, and his project is the same kind of problem repeated a million times, so it scales. Contributions outrun one person: he treats each one as signal, has skills that reshape a contribution to fit the conventions, and can only judge ideas one at a time.
+
+**Harnesses are thin (37:25–37:54).** Agent apps may not last, because they are only code; what holds people is the subscription. Value moves to the framework and the data.
+
+- *For SocialUs:* our pipeline plus the knowledge store is a first self-improving factory for SocialUs the company. The same judgment bottleneck will hit any member-improved library, so plan its curation early.
+
+### 7. Business as code, and software as content
+
+**A whole company in one program (47:51–50:11).** Email, domain, payment policy, payroll, company formation, cap table, HR, products and services: each a declared building block. Companies can already be formed by API (a bank account, tax records, email). His sharpest line on this (50:08): building an *agent that clicks through setup* is the wrong product. Each piece should be a declared building block, wired together.
+- *For SocialUs:* this sharpens the shop-setup agent. The interview's output is a described business made of building blocks; the agent doesn't fill in settings forms.
+
+**Forkable companies and remix culture (50:20–52:10).** Software becomes like content: someone makes a thing in a weekend, others fork it and mix it with two or three other ideas. Then the forks grow into a network.
+- *For SocialUs:* that network, run for locals, with trust and money staying local.
+
+**UI built for machines (53:36–55:13).** FoldKit builds screens from plain functions and state machines, tested by behaviour, not React's tag syntax. That makes interfaces easy to generate and embed.
+- *For SocialUs:* a candidate shape for the chat-generated interface, after beta.
+
+## How to follow the project
+
+- **Alchemy:** [releases and code](https://github.com/alchemy-run/alchemy) and [blog](https://alchemy.run). v2 is in beta. Look again when v2 goes stable, when Alchemy Domain ships a stable version, or when Vercel or Postgres support arrives.
+- **Effect:** v4 has been stable since 2026-10-01; [effect.website](https://effect.website).
+- **Neighbouring projects:** Rivet (open Durable Objects), FoldKit (UI built for machines), and the Syntax episode with Michael Arnaldi (Effect's creator), recorded the week before.
+
 ## Where it touches a ruling
 
 - **Payroll, HR and employee management are a Won't** (what-this-is). Sam's company-as-code includes them. The ruling stays. If "Out of one, many" ever needs them, it is new territory, and legal goes to counsel.
