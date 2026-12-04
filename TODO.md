@@ -48,6 +48,7 @@ Agents' part, all milestoned for Jan 6: phone sign-up, new accounts start small,
 10. **After the waitlist and the chat-first first slice: shop by your values and the blue dot, pick the first slice.** [Brief](planning/briefs/shop-by-your-values-2026-11-21.md)
 11. **Who is local here?: pick the first slice** for showing the person behind a Page (A recommended: the owner's card with up to three pasted clips). [Brief](planning/briefs/who-is-local-here-2026-11-23.md)
 12. **After January 6: pick how we prove our costliest promises** (A recommended: random-sequence tests on sign-up and bans, no new plugin). [Review](planning/research/proving-promises-2026-11-26.md)
+13. **Answer the product calls from the chore cleanup (about 10 minutes, phone).** Eight short questions, each with a recommendation: the old knowledge store's unfinished work, the help page and logo for opening, map pins, a visitor's area, later ideas to keep or drop, prepaid lines, businesses with no website, seeded fitness classes. Say the letter for each to an agent. [List](https://github.com/donlafranchi/socialus-web/issues/1569#issuecomment-7418629748)
 
 Low priority: in Cloudflare, delete the leftover Worker named socialus-plan-dashboard.
 
