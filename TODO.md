@@ -31,8 +31,7 @@ Agents' part, all milestoned for Jan 6: phone sign-up, new accounts start small,
 
 ## Everything else, in order
 
-1. **Approve the door tuning (3 pull requests, about 2 minutes).** Approval sticks across pushes, your migration apply counts as approval, add-only migrations and CI files stop waiting on you, and "approve it" in chat counts. Approve by saying "approve it" in the thread, or add the `pm-approved` label to each: [web](https://github.com/donlafranchi/socialus-web/pull/1581), [plan](https://github.com/donlafranchi/socialus-plan/pull/505), [ops](https://github.com/donlafranchi/socialus-ops/pull/212).
-   - **Store:** in Claude project settings, give cloud threads a cloud environment that allows www.socialus.org and saves the store key, so the six new practices can be proposed for your approval.
+1. **Give cloud threads the store (about 5 minutes).** In Claude project settings, give cloud threads a cloud environment that allows www.socialus.org and saves the store key, so the six new practices can be proposed for your approval.
 2. **Run the report test with three accounts.** Proves the AI first read on reports. [Steps](https://github.com/donlafranchi/socialus-web/issues/220)
 3. **Decide the one-strike policy.** How we treat people trying to get over. [Options](planning/research/one-strike-2026-11-06.md)
 4. **Finish monitoring (about 15 minutes, computer).** [Detail](https://github.com/donlafranchi/socialus-web/blob/main/INFRASTRUCTURE.md#11-error-tracking)
