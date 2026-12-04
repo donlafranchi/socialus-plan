@@ -26,7 +26,7 @@ Priya repairs bikes at weekends and has never listed anything. She opens the cre
 
 ## Not this
 
-Any per-creator dashboard. A leaderboard, a "trending" surface, or anything ranked for its own sake. A notification that anyone was searched for. Using this in ordering or ranking. Saved-search contents, which stay owner-only with no exception.
+Any per-creator dashboard. A notification that anyone was searched for. Using this in ordering or ranking. Saved-search contents, which stay owner-only with no exception.
 
 ## Why
 
@@ -92,7 +92,7 @@ Any per-creator dashboard. A leaderboard, a "trending" surface, or anything rank
 
 **The PM's frame, widened 2026-09-15: *"the point is to help creators create and to help our members find what they need locally"*, and *"one community's trend could help a similar community… this is for the good of all the members. We want this to grow and to help our members become creators and earn money."*** **Three purposes now, all about matching a need to a person who could meet it:** helping somebody decide what to start · helping somebody find what they need nearby · **showing somebody that a thing works elsewhere and could work here.**
 
-**It must not become:** a measure of engagement · anything with the word *trending* on it · a ranked list read for its own sake · an input to ordering, which `model.md` already forbids from carrying anything but locality, recency and declared interest · a reason to send anyone a notification, which the pull-back-notification refusal already covers · a product sold to anyone.
+**It must not become:** a measure of engagement · an input to ordering, which `model.md` already forbids from carrying anything but locality, recency and declared interest · a reason to send anyone a notification, which the pull-back-notification refusal already covers · a product sold to anyone.
 
 **The test for any future change: does this help somebody decide what to start, help somebody find what they need nearby, or show them a thing that works elsewhere and could work here?** If none of the three, it is out, whatever else it would be good for.
 
@@ -144,6 +144,7 @@ This captures **a person looking for a thing that does not exist near them.** **
 - **Whether members are told this is happening**, and where. `policy.md`'s posture argues yes; nothing yet says how.
 
 ## Rulings
+- **2026-11-30 — No ban on leaderboards, progress bars, referral mechanics, "most requested" or trending: towns may race to open, and members may opt in to a leaderboard of how they helped SocialUs grow. Individuals stay protected; any count shown is an anonymized aggregate past the floor.** The PM: *"there is no ban remove all bans … we are going to try to protect individual users and anonymized aggregate data. And some users or members may want to be on a leaderboard that shows how much they've helped the platform grow."* [for now] [replaces "Not this": A leaderboard, a "trending" surface, or anything ranked for its own sake.]
 - **2026-09-15 — Search trends roll up across metros; cross-metro is a requirement, not a later nice-to-have.** The PM: *"we want to know all the trends everywhere. Don't make them hard to aggregate and analyze. One community's trend could help a similar community… this is for the good of all the members. We want this to grow and to help our members become creators and earn money."* **Supersedes the same-day "scoped to one metro, no cross-metro view".** Grain stays one term per metro per month holding an **exact count**; a region, a cohort and everywhere are all sets of metros. **Three things would break rollup and are cheap to avoid now: storing the display band instead of the count, dropping sub-threshold rows at write time, and normalising terms per metro.** The purpose test widens to three: decide what to start · find what you need nearby · **see that a thing works elsewhere and could work here.** Refusals unchanged.
 - **2026-09-15 — One line the copy must not cross: showing unmet demand is not a promise that acting on it pays.** The PM now describes this as helping members earn money. Forty searches are forty searches, not forty customers, and `voice.md` already forbids promises the product cannot back.
 - **2026-09-15 — Search aggregates are kept forever. The PM: *"Retention is forever. We want trends."*** Supersedes the same-day 30-day proposal. **No privacy cost in the aggregate half**: an aggregate exists only once it has passed the floor of ten distinct members and the identifying-term rule, so by construction it holds nothing that identifies anyone. **Consequence stated in F089: nothing ages out, so every protection must hold on the day the row is written** — which raises the stakes on the term rule, already the criterion most likely to be dropped as an edge case.
