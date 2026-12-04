@@ -1,5 +1,7 @@
 # Your to-do list
 
+**As of 2026-12-04** · Source: hand-written · Maintained by: hand (set by tend-docs from the last commit date; the owner confirms on next edit)
+
 Everything only you can do: set-up, accounts, calls and reviews, now and before launch. App features are not here; ask an agent "what's next" for those.
 
 Agents keep this list. When you finish something, say so and the line is deleted; git keeps the history. Steps live behind each link, never here.
