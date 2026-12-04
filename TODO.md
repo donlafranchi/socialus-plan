@@ -31,10 +31,7 @@ Agents' part, all milestoned for Jan 6: phone sign-up, new accounts start small,
 
 ## Everything else, in order
 
-1. **Switch on the door check (about 5 minutes, phone browser, github.com, not the app).** The factory practices are merged; this makes "one-way changes wait for you" a hard rule. [Summary](https://github.com/donlafranchi/socialus-plan/blob/main/planning/briefs/factory-practices-2026-12-04.md)
-   - **Web and plan:** repo → Settings → Rules → Rulesets → "main: merges when green" → Require status checks to pass → Add checks → type `door` → pick it → Save changes. Do plan only after the next step.
-   - **Plan first:** add the `pm-approved` label to the pull request "docs: bots satisfy the door check" (plan #491), so the status and dashboard bots keep publishing once door is required.
-   - **Ops:** Settings → Rules → Rulesets → New ruleset → New branch ruleset → name "main: merges when green", Enforcement Active, Target branches → Add target → Include default branch → tick Require status checks to pass → Add checks → `door` → Create.
+1. **Approve the door tuning (3 pull requests, about 2 minutes).** Approval sticks across pushes, your migration apply counts as approval, add-only migrations and CI files stop waiting on you, and "approve it" in chat counts. Approve by saying "approve it" in the thread, or add the `pm-approved` label to each: [web](https://github.com/donlafranchi/socialus-web/pull/1581), [plan](https://github.com/donlafranchi/socialus-plan/pull/505), [ops](https://github.com/donlafranchi/socialus-ops/pull/212).
    - **Store:** in Claude project settings, give cloud threads a cloud environment that allows www.socialus.org and saves the store key, so the six new practices can be proposed for your approval.
 2. **Run the report test with three accounts.** Proves the AI first read on reports. [Steps](https://github.com/donlafranchi/socialus-web/issues/220)
 3. **Decide the one-strike policy.** How we treat people trying to get over. [Options](planning/research/one-strike-2026-11-06.md)
