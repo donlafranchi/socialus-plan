@@ -29,20 +29,21 @@ Agents' part, all milestoned for Jan 6: phone sign-up, new accounts start small,
 
 ## Everything else, in order
 
-1. **Run the report test with three accounts.** Proves the AI first read on reports. [Steps](https://github.com/donlafranchi/socialus-web/issues/220)
-2. **Decide the one-strike policy.** How we treat people trying to get over. [Options](planning/research/one-strike-2026-11-06.md)
-3. **Finish monitoring (about 15 minutes, computer).** [Detail](https://github.com/donlafranchi/socialus-web/blob/main/INFRASTRUCTURE.md#11-error-tracking)
+1. **Approve the factory practices (about 10 minutes).** Read the one-page summary, then say go to an agent: it merges the three "factory practices" pull requests and makes the new door check required. Also let cloud threads reach the knowledge store (Claude project settings → cloud environment: allow www.socialus.org and save the store key), so the six new practices can be proposed for your approval. [Summary](planning/briefs/factory-practices-2026-12-04.md)
+2. **Run the report test with three accounts.** Proves the AI first read on reports. [Steps](https://github.com/donlafranchi/socialus-web/issues/220)
+3. **Decide the one-strike policy.** How we treat people trying to get over. [Options](planning/research/one-strike-2026-11-06.md)
+4. **Finish monitoring (about 15 minutes, computer).** [Detail](https://github.com/donlafranchi/socialus-web/blob/main/INFRASTRUCTURE.md#11-error-tracking)
    - **Sentry, check what was sent unscrubbed (11-16 to 11-26):** for ten days error reports went out without the email, phone and search-term scrubbing (fixed now). In Sentry, Issues → socialus-web → last 14 days: open each issue first seen since 11-16; if its URL or message shows an email, phone number or someone's search words, tick it and Delete. Then Project Settings → Security & Privacy → turn on Data Scrubber and Use Default Scrubbers. Or sign in to Sentry in the app's browser pane and tell an agent to do the check.
    - **Vercel, spend alert:** vercel.com → team socialus → Settings → Billing → Spend Management → set **$60**, notifications on, leave "Pause production deployments" **off** → Save.
    - **Previews, your call (Pro lifted the build cap):** A) keep them off (now); B) previews only for PRs marked for your look, each pointed at a test database, about 3 cents a build (recommended: you see UI before it is live, members' data stays out of it); C) previews for every PR, the same, more builds.
-4. **Open the remaining accounts:** a free HUD account (web #849) and Cloudflare image safety (child-safety scanning no longer needs an NCMEC account, so it can go on now). Also file the private Supabase support ticket.
-5. **Talk with 5 people who have tried SocialUs,** after the landing page and sign-up are live (the PM, 2026-11-12). Real evidence for the next calls. [Plan](planning/research/founding-circle-2026-10-21.md)
-6. **Read the wording waiting for you:** decency lines, Remind me, search card. [Wording](planning/research/rules-review-2026-10-25.md)
-7. **After the waitlist: pick the reward for bringing people in, how new kinds of business are welcomed and the map pins.** [Brief](planning/briefs/unmet-search-and-welcome-2026-11-12.md)
-8. **React to ideas:** scouts, artists, outer counties, outreach. [Ideas](planning/research/local-creators-2026-10-21.md)
-9. **After the waitlist and the chat-first first slice: shop by your values and the blue dot, pick the first slice.** [Brief](planning/briefs/shop-by-your-values-2026-11-21.md)
-10. **Who is local here?: pick the first slice** for showing the person behind a Page (A recommended: the owner's card with up to three pasted clips). [Brief](planning/briefs/who-is-local-here-2026-11-23.md)
-11. **After January 6: pick how we prove our costliest promises** (A recommended: random-sequence tests on sign-up and bans, no new plugin). [Review](planning/research/proving-promises-2026-11-26.md)
+5. **Open the remaining accounts:** a free HUD account (web #849) and Cloudflare image safety (child-safety scanning no longer needs an NCMEC account, so it can go on now). Also file the private Supabase support ticket.
+6. **Talk with 5 people who have tried SocialUs,** after the landing page and sign-up are live (the PM, 2026-11-12). Real evidence for the next calls. [Plan](planning/research/founding-circle-2026-10-21.md)
+7. **Read the wording waiting for you:** decency lines, Remind me, search card. [Wording](planning/research/rules-review-2026-10-25.md)
+8. **After the waitlist: pick the reward for bringing people in, how new kinds of business are welcomed and the map pins.** [Brief](planning/briefs/unmet-search-and-welcome-2026-11-12.md)
+9. **React to ideas:** scouts, artists, outer counties, outreach. [Ideas](planning/research/local-creators-2026-10-21.md)
+10. **After the waitlist and the chat-first first slice: shop by your values and the blue dot, pick the first slice.** [Brief](planning/briefs/shop-by-your-values-2026-11-21.md)
+11. **Who is local here?: pick the first slice** for showing the person behind a Page (A recommended: the owner's card with up to three pasted clips). [Brief](planning/briefs/who-is-local-here-2026-11-23.md)
+12. **After January 6: pick how we prove our costliest promises** (A recommended: random-sequence tests on sign-up and bans, no new plugin). [Review](planning/research/proving-promises-2026-11-26.md)
 
 Low priority: in Cloudflare, delete the leftover Worker named socialus-plan-dashboard.
 
