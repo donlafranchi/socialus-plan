@@ -6,6 +6,8 @@ Local discovery app: buy, sell, trade, gather. Sacramento beta opens 2027-01-06;
 
 ## Always on (every session)
 
+**New rules and concepts:** the reviewed knowledge store v2 content is in `product/knowledge-v2/` until the store is live (#1558). Where it differs from the old store, it wins.
+
 **Talking to the PM:** the rule's one home is the store's `practice.talk-to-the-pm`; `get` it before your first reply to the PM or to Dispatch, and follow it in every reply.
 
 **Deciding**
