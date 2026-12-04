@@ -1,6 +1,6 @@
-# Concepts (63)
+# Concepts (64)
 
-Generated from the knowledge store v2 seed (socialus-web #1559) on 2026-12-04. Read-only: do not edit here. The store replaces this folder when it is live (#1558).
+Generated from the knowledge store v2 seed (socialus-web #1559). Read-only: do not edit here. The store replaces this folder when it is live (#1558).
 
 ## Member  `concept.member`
 *Also called: person (refused as a noun, 2026-09-19); user; account; You (their private surface)*
@@ -418,4 +418,11 @@ Slang or coded words people use in place of plain ones. Many are harmless new tr
 The interface SocialUs builds for each request: the agent picks from our own set of components (widgets) and fills them with the answer. We design the components ourselves, so the look stays ours, and our own agents draw on our components and resources. Inside our app no sandbox is needed, since the components are our code; what members write is shown as data, never run as code. Letting other apps show our components is a later option, allowed when it benefits our members, and that is where a sandbox (MCP Apps) matters.
 
 **Why:** The PM (2026-12-01): render our own components, design them ourselves rather than have a host draw its own style; others may render them if it benefits members; our app is self-contained, so no sandbox. Builds on the 2026-11-26 ruling (chat and search with a generated interface). Options considered: Google A2UI (host draws), MCP Apps (sandboxed HTML), Vercel AI SDK pattern (tool call rendered as our component; the closest fit).
+
+## Brand and design system  `concept.brand-and-design-system`
+*Also called: style guide (the narrower term); brand book; design language*
+
+The full design package: a design system (tokens for color, type and spacing, components, patterns, content and voice rules) plus brand guidelines (logo, color, type, imagery, voice). Written so agents can read it; tokens run in code and the store holds the choices and their reasons.
+
+**Why:** The PM (2026-12-01): asked what a full design package for the program is called.
 

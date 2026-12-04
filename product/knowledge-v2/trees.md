@@ -1,6 +1,6 @@
 # Trees (79 nodes)
 
-Generated from the knowledge store v2 seed (socialus-web #1559) on 2026-12-04. Read-only: do not edit here. The store replaces this folder when it is live (#1558).
+Generated from the knowledge store v2 seed (socialus-web #1559). Read-only: do not edit here. The store replaces this folder when it is live (#1558).
 
 ## opportunity-tree
 
