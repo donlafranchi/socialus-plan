@@ -112,8 +112,12 @@ Code is the architect. Any ticket touching schema, RLS, or routes starts with a 
 - Cowork commits its own doc changes here, on a branch. Message: `docs: what`.
 - Code commits in `socialus-web`, branch per ticket. Who merges and when the PM looks: `ops-pattern/process/PIPELINE.md` § Who checks what. A merge to main there deploys to production.
 - **Every change goes by branch and PR** *(2026-10-05)*: main requires the `lint` check (ruleset "main: merges when green"), so a direct push is rejected. Auto-merge is on: `gh pr merge --auto --squash` merges once lint passes. The STATUS workflow earns the same check on its own commits (`.github/workflows/status.yml`).
-- Anything bigger than a doc touch-up goes by branch and PR here. **Whoever does the work merges it, Code or Cowork** — self-merge is fine, and needs no approval and no second reviewer.
+- Anything bigger than a doc touch-up goes by branch and PR here. **Whoever does the work merges it, Code or Cowork** — self-merge is fine for a two-way door, and needs no approval and no second reviewer; a one-way door waits for the PM (below).
 - Never cross-commit (guideline — the repo split enforces it). Never rewrite history ([production-asks-don]).
+
+## Doors, cleanup and friction (factory practices, the PM, 2026-12-04)
+
+Every PR fills `Door:`, `Cleanup:` and `Friction:` in `.github/pull_request_template.md`; the `door` check reads them. **Two-way** (a revert puts it back): self-merge on green as above. **One-way** (hard to undo; `.github/one-way-paths.txt` is the floor): never self-merge; it waits for the PM's `pm-approved` after the last commit, and the ask goes on `TODO.md`. **Friction:** before marking a PR ready, answer "what was hard, what was missing?" and file each lasting answer as a `friction` Issue (search first), or write `none`. A weekly sweep groups reports that share a cause into one `friction-group` chore.
 
 ## Sessions
 

@@ -1,0 +1,8 @@
+# One-way doors in socialus-plan: changes that are hard to undo once merged, so they wait for the PM's `pm-approved`.
+# Read by scripts/check-door.cjs (the door check). One regular expression per line, matched against changed file paths;
+# `#` starts a comment. Most planning changes are two-way (a revert puts them back); rulings go through the store.
+^accepted-risks/                                        # accepting a risk is the PM's call
+^\.github/workflows/                                    # the checks that decide what merges
+^\.github/one-way-paths\.txt$                           # this list
+^scripts/check-door\.cjs$                               # the door check itself
+^scripts/lint\.sh$                                      # the required lint
