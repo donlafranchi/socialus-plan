@@ -1,6 +1,6 @@
 > **SETTLED — do not re-raise:** wealth circulates here, it is never extracted — the many benefit, not a few, and that is the only test any money decision has to pass. Monetization is open to any mechanism that passes it (fees, dues, a producer-sales cut, advertising, anything). The platform takes only what it needs to run and gives back the rest to the communities that generated it. Who is paid what, ownership, and incorporation stay open. Priority order: `product/foundation/monetization.md`.
 
-# Beta · beta runs until April 2027 · criterion roll-up: 311/505 criteria met (62%), checked 195, reviewed 138, smoked 0, PM looked 0 across 52 features, 3 red, 0 reports stale · Issues closed 163/188 (alongside, not the headline) · updated 2026-12-04 11:58 PT
+# Beta · beta runs until April 2027 · criterion roll-up: 311/505 criteria met (62%), checked 195, reviewed 138, smoked 0, PM looked 0 across 52 features, 3 red, 0 reports stale · Issues closed 163/188 (alongside, not the headline) · updated 2026-12-04 12:42 PT
 
 **The dashboard is a web page: [https://socialus-plan-dashboard.pages.dev/](https://socialus-plan-dashboard.pages.dev/)** (generated daily; also `dashboard/status-dashboard.html`). This file only points to it.
 
@@ -33,7 +33,7 @@
 - P1 · By Dec 18: say who watches the report queue in opening week
 - P1 · Week of Dec 28: the private dry run
 - P1 · Wednesday Jan 6: Sacramento opens
-- P2 · Switch on the door check (about 5 minutes, phone browser, github.com, not the app)
+- P2 · Approve the door tuning (3 pull requests, about 2 minutes)
 - P2 · Run the report test with three accounts
 - P2 · Decide the one-strike policy
 - P2 · Finish monitoring (about 15 minutes, computer)
