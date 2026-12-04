@@ -29,7 +29,11 @@ Agents' part, all milestoned for Jan 6: phone sign-up, new accounts start small,
 
 ## Everything else, in order
 
-1. **Approve the factory practices (about 10 minutes).** Read the one-page summary, then say go to an agent: it merges the three "factory practices" pull requests and makes the new door check required. Also let cloud threads reach the knowledge store (Claude project settings → cloud environment: allow www.socialus.org and save the store key), so the six new practices can be proposed for your approval. [Summary](planning/briefs/factory-practices-2026-12-04.md)
+1. **Switch on the door check (about 5 minutes, phone browser, github.com, not the app).** The factory practices are merged; this makes "one-way changes wait for you" a hard rule. [Summary](https://github.com/donlafranchi/socialus-plan/blob/main/planning/briefs/factory-practices-2026-12-04.md)
+   - **Web and plan:** repo → Settings → Rules → Rulesets → "main: merges when green" → Require status checks to pass → Add checks → type `door` → pick it → Save changes. Do plan only after the next step.
+   - **Plan first:** add the `pm-approved` label to the pull request "docs: bots satisfy the door check" (plan #491), so the status and dashboard bots keep publishing once door is required.
+   - **Ops:** Settings → Rules → Rulesets → New ruleset → New branch ruleset → name "main: merges when green", Enforcement Active, Target branches → Add target → Include default branch → tick Require status checks to pass → Add checks → `door` → Create.
+   - **Store:** in Claude project settings, give cloud threads a cloud environment that allows www.socialus.org and saves the store key, so the six new practices can be proposed for your approval.
 2. **Run the report test with three accounts.** Proves the AI first read on reports. [Steps](https://github.com/donlafranchi/socialus-web/issues/220)
 3. **Decide the one-strike policy.** How we treat people trying to get over. [Options](planning/research/one-strike-2026-11-06.md)
 4. **Finish monitoring (about 15 minutes, computer).** [Detail](https://github.com/donlafranchi/socialus-web/blob/main/INFRASTRUCTURE.md#11-error-tracking)
