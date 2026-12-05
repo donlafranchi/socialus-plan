@@ -28,23 +28,20 @@ Local discovery app: buy, sell, trade, gather. Sacramento beta opens 2027-01-06;
 
 ## When to ask the store
 
-The knowledge store is the MCP server at `socialus.org/api/knowledge/mcp` (tools: `live`, `search`, `get`, `history`, `as_of`, `precedents`, `why`, `concept`, `how`, `review_method`, `upkeep`, `propose`).
+The knowledge store is the MCP server at `https://www.socialus.org/api/knowledge/mcp` (always `www`: the bare domain answers 308 and a client that does not follow it sees no tools). Tools: `tree` (slug or old id: the why and the how of any work, path up, children down, the gaps), `guides` (principles, guidelines, rules and practices, by slug, words, old id, domain or kind), `concepts` (the nouns), `put` (writes). The old store's tools were deleted on 2026-12-05 (socialus-web #1583); its records are in the socialus-legal backup.
 
 | When | Ask the store |
 |---|---|
-| Starting work in an area | `live` for each concern touched (pages, posts, explore-and-map, search-and-ranking, onboarding, notifications and the like) |
-| Deciding something not covered | `precedents`, then `search`. No well-worn path means A/B/C. |
-| Touching schema, RLS, auth or migrations | `live` for security and privacy, plus `how` building |
-| Opening or merging a PR | `how` reviewing and `how` shipping |
-| Planning, or writing a scenario or ticket | `how` planning |
-| Writing words members will read | `live` words-and-voice, and landing-and-announcements for those pages |
-| Reports, moderation, user content, AI reading content | `live` moderation-and-reports and child-safety |
-| Money, fees, payments | `live` fees-and-income and payments. Legal goes to counsel. |
-| CI, deploys, speed, errors | `live` ci-and-deploys, performance, errors, uptime-and-alerts |
-| Two live records conflict, or "why is it this way" | `get`, `history`, `why`. Build to the newer, then `propose` retiring the older with the reason so one remains. A refusal is kept as a flag for the PM. |
-| "What did we decide back then", or how an idea changed | `as_of`, `concept` |
-| Judging a new tool or method | `review_method` |
-| Writing or trimming docs | `how` docs |
+| Starting work in an area, or on a scenario, feature or story | `tree` on its slug or old id, then `guides` with the domain |
+| Deciding something not covered | `guides` for precedents and rulings, then the decision rule. No well-worn path means A/B/C. |
+| Touching schema, RLS, auth or migrations | `guides` with domain building and trust-and-safety |
+| Opening or merging a PR, planning, or writing a scenario or ticket | `guides` kind practice |
+| Writing words members will read | `guides` with domain communications |
+| Reports, moderation, user content, AI reading content | `guides` with domain trust-and-safety |
+| Money, fees, payments | `guides` with domain finance. Legal goes to counsel. |
+| CI, deploys, speed, errors | `guides` with domain telemetry-and-bugs |
+| What a word means | `concepts` |
+| Two live records conflict, or "why is it this way" | `guides` on the slug. Build to the newer, then `put` the retiring change with the reason so one remains. |
 
 If the store can't be reached, say so and work from the repo docs.
 
