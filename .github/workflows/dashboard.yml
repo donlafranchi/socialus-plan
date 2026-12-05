@@ -95,6 +95,11 @@ jobs:
               -f status=completed -f conclusion=success \
               -f 'output[title]=scripts/lint.sh passed (dashboard workflow)' \
               -f "output[summary]=Run $GITHUB_RUN_ID ran scripts/lint.sh on this commit before publishing it." >/dev/null
+            # main also requires `door` (factory practices, 2026-12-04). A regenerated view is a two-way door.
+            gh api "repos/$GITHUB_REPOSITORY/check-runs" -f name=door -f head_sha="$sha" \
+              -f status=completed -f conclusion=success \
+              -f 'output[title]=Two-way door: a regenerated view (dashboard workflow)' \
+              -f "output[summary]=Run $GITHUB_RUN_ID regenerated a view; a revert puts it back." >/dev/null
             git push origin HEAD:main
           }
           publish || { git pull --rebase origin main && publish; }

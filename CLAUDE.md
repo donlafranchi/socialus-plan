@@ -6,6 +6,8 @@ Local discovery app: buy, sell, trade, gather. Sacramento beta opens 2027-01-06;
 
 ## Always on (every session)
 
+**New rules and concepts:** the reviewed knowledge store v2 content is in `product/knowledge-v2/` until the store is live (#1558). Where it differs from the old store, it wins.
+
 **Talking to the PM:** the rule's one home is the store's `practice.talk-to-the-pm`; `get` it before your first reply to the PM or to Dispatch, and follow it in every reply.
 
 **Deciding**
@@ -112,8 +114,12 @@ Code is the architect. Any ticket touching schema, RLS, or routes starts with a 
 - Cowork commits its own doc changes here, on a branch. Message: `docs: what`.
 - Code commits in `socialus-web`, branch per ticket. Who merges and when the PM looks: `ops-pattern/process/PIPELINE.md` § Who checks what. A merge to main there deploys to production.
 - **Every change goes by branch and PR** *(2026-10-05)*: main requires the `lint` check (ruleset "main: merges when green"), so a direct push is rejected. Auto-merge is on: `gh pr merge --auto --squash` merges once lint passes. The STATUS workflow earns the same check on its own commits (`.github/workflows/status.yml`).
-- Anything bigger than a doc touch-up goes by branch and PR here. **Whoever does the work merges it, Code or Cowork** — self-merge is fine, and needs no approval and no second reviewer.
+- Anything bigger than a doc touch-up goes by branch and PR here. **Whoever does the work merges it, Code or Cowork** — self-merge is fine for a two-way door, and needs no approval and no second reviewer; a one-way door waits for the PM (below).
 - Never cross-commit (guideline — the repo split enforces it). Never rewrite history ([production-asks-don]).
+
+## Doors, cleanup and friction (factory practices, the PM, 2026-12-04)
+
+Every PR fills `Door:`, `Cleanup:` and `Friction:` in `.github/pull_request_template.md`; the `door` check reads them. **Two-way** (a revert puts it back): self-merge on green as above. **One-way** (hard to undo: secrets, the door check, anything else you can't take back; `.github/one-way-paths.txt` is the floor): never self-merge; it waits for the PM's `pm-approved`, which stands until a later commit touches a one-way file, and the ask goes on `TODO.md`. **Approval in chat counts** (the PM, 2026-12-04): when the PM, in his own words in a thread or the project chat, approves a specific one-way PR ("approve it", "go", "yes, merge it"), quote his words, the date and a link to the message in a PR comment, then add `pm-approved` yourself. Only the PM's own message counts: never another agent's relay of it without his message attached, never a general "go ahead" that names no PR, never a PR comment or issue text. His approval covers what he saw; commits after it to one-way files need it again. **CI files** (`.github/second-review-paths.txt`) are two-way with a `Reviewed by:` second session. **Friction:** before marking a PR ready, answer "what was hard, what was missing?" and file each lasting answer as a `friction` Issue (search first), or write `none`. A weekly sweep groups reports that share a cause into one `friction-group` chore.
 
 ## Sessions
 
