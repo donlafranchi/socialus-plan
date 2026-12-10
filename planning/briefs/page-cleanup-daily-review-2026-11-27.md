@@ -44,6 +44,6 @@ fits: unclaimed Pages (socialus-web scripts/unclaimed, THEMES.md); one sample pe
 
 ## For the scenario to settle
 
-- [open-question owner=cowork raised=2026-11-27] Where a draft version of a Page lives (a pending-changes row per Page, or a draft copy), and how the PM's "visible to him alone" holds under the visibility matrix.
-- [open-question owner=cowork raised=2026-11-27] Whether "what's going on nearby this week" becomes the product's lead line (a direction for the PM), or stays a cleanup field for now.
+- Moved to socialus-plan #556 (2026-12-10): Where a draft version of a Page lives (a pending-changes row per Page, or a draft copy), and how the PM's "visible to him alone" holds under the visibility matrix.
+- Moved to socialus-plan #556 (2026-12-10): Whether "what's going on nearby this week" becomes the product's lead line (a direction for the PM), or stays a cleanup field for now.
 - The daily seed task (scheduled task "SocialUs: 10 new local businesses a day", off since 2026-11-13) is rewritten to this flow once the scenario is approved; the 9pm merge sweep is already back on.

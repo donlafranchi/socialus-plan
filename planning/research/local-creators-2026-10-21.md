@@ -164,7 +164,7 @@ Not built for the pilot: video (photos first, pending the short-video ruling), a
 
 **5. Name.** Scouts (§ 3).
 
-[open-question owner=don raised=2026-10-21] Which of A/B/C for what scouts get, the first-run window, exclusivity and disclosure; and whether "Scouts" is the name.
+Moved to socialus-plan #553 (2026-12-10): Which of A/B/C for what scouts get, the first-run window, exclusivity and disclosure; and whether "Scouts" is the name.
 
 **Risks to watch:**
 - A scout asks a business for free food. The code forbids it and the report path catches it; one case in the pilot is a stop-and-review.
