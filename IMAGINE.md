@@ -20,10 +20,6 @@ Its parts, each an open idea below: a small transaction fee; a widget library; a
 
 **What would make it real:** the PM picks a first feature to build under it.
 
-[open-question owner=don raised=2026-11-27] When could a transaction fee come, given purchasing is deferred (D-0240)?
-[open-question owner=don raised=2026-11-27] Is there a verification floor for operators, given no stronger verification is being built (D-0087)?
-[open-question owner=don raised=2026-11-27] Which layer comes first?
-[open-question owner=don raised=2026-11-27] Which trust signals, if any, are public?
 
 *Analysis, agent:* store ideas that may become its parts: inventory import (CO-0040), vouching (CO-0042), two-way ratings (CO-0036), evidence of deceit (CO-0032), a private honesty signal (CO-0076), the cooperative engine (CO-0018).
 
