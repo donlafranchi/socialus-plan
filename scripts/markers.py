@@ -593,7 +593,7 @@ def platform_scenario_error(path):
 NOT_PRINCIPLE = [  # (pattern, what it is, its home) — from process/WHERE-THINGS-GO.md
     (r"\bF\d{3}\b", "a ruling about a scenario", "inline under `## Rulings` in planning/scenario-F###.md (the spine once it ships)"),
     (r"(?<![\w`])#\d+\b", "a dated ruling tied to an Issue", "inline under `## Rulings` in the scenario or product doc it governs"),
-    (r"(?i)\b(copy|wording|label|button text|tone)\b", "copy", "product/foundation/voice-and-tone.md, or the scenario's criteria"),
+    (r"(?i)\b(copy|wording|label|button text|tone)\b", "copy", "the knowledge store's voice guideline (domain communications), or the scenario's criteria"),
     (r"(?i)\b(pipeline|pull request|PRs?|merge[sd]?|CI|lint|skill|commit|worktree|handoff)\b", "process", "ops-pattern/process/"),
     (r"(?i)\b(accepted risk|RLS|migration|column|SECURITY DEFINER)\b", "security or stack", "accepted-risks/*.json or the system doc in product/systems/"),
     (r"(?i)\b(criterion|criteria)\b", "a scenario criterion", "the scenario's `## Acceptance`"),
