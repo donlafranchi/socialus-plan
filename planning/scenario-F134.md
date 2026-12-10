@@ -43,7 +43,7 @@ Hearting or saving without an account (option B, not picked). Reporting without 
 
 **What changes from 2026-09-23.** That ruling withheld what was happening and showed only that something was. It was gating, not privacy: a public post is one its owner made public. So it goes, with the rulings that built the withheld card, the no-pins map and the list-only signed-out Explore. **What protected members stays**, because it was never about signed-out reading: followers-only posts (2026-09-21), group Page levels (2026-09-15), the owner's choice of exact place or neighbourhood (2026-09-30), contact fields set to members (2026-10-07), and names shown between members only (2026-09-30). What a visitor may read and may not write is held in SQL, because the database answers anyone with the publishable key. F093 is retired with this scenario; its withheld card comes out of the code under criterion 8.
 
-**Path: well-worn.** Airbnb, Luma and Google Business Profile keep browse and detail open signed out and ask for sign-in only when someone saves, follows or registers (`planning/research/design-references.md`). [platform key: what a visitor may read and may not write is enforced in SQL against anyone holding the publishable key, and a native client holds it too]
+**Path: well-worn.** Airbnb, Luma and Google Business Profile keep browse and detail open signed out and ask for sign-in only when someone saves, follows or registers. [platform key: what a visitor may read and may not write is enforced in SQL against anyone holding the publishable key, and a native client holds it too]
 
 ## Rulings
 
