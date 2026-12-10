@@ -13,7 +13,6 @@
 - **2026-10-16** — Local means money comes back to where it was generated; it is never a distance, a map or a metro. [for now] (PRINCIPLES.md)
 - **2026-10-25** — Data serves the members it comes from. [for now] (PRINCIPLES.md)
 - **2026-10-25** — In public, locality is coarse; precision stays private (PRINCIPLES.md)
-- **2026-10-25** — Promotion earns its place by serving members. [for now] (PRINCIPLES.md)
 - **2026-10-25** — AI helps people and doesn't stand in for them; what an assistant knows belongs to the member. [for now] (PRINCIPLES.md)
 - **2026-10-25** — Measure what happens inside the app; the north star is time and money together (PRINCIPLES.md)
 - **2026-11-01** — SocialUs grows only as fast as it can pay for itself. [for now] (PRINCIPLES.md)

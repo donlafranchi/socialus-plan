@@ -121,7 +121,6 @@
 - **2026-10-26** · [for now] · open-your-town — `/open`: a town opens at 100 makers and 1,000 supporters; the first 3 to reach both open this round (product/ui/surfaces.md)
 - **2026-10-25** · [for now] · principles, privacy, data — Data serves the members it comes from. [for now] (PRINCIPLES.md)
 - **2026-10-25** · [for now] · principles, map, privacy — In public, locality is coarse; precision stays private (PRINCIPLES.md)
-- **2026-10-25** · [for now] · principles, explore, discovery — Promotion earns its place by serving members. [for now] (PRINCIPLES.md)
 - **2026-10-25** · [for now] · principles, ai — AI helps people and doesn't stand in for them; what an assistant knows belongs to the member. [for now] (PRINCIPLES.md)
 - **2026-10-25** · [always] · principles, fees — What never-extractive rules out: selling member data, and a revenue line that works better when a member is stuck. [always] (PRINCIPLES.md)
 - **2026-10-25** · [for now] · principles, metrics — Measure what happens inside the app; the north star is time and money together (PRINCIPLES.md)
