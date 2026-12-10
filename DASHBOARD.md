@@ -1,6 +1,6 @@
 > **SETTLED — do not re-raise:** wealth circulates here, it is never extracted — the many benefit, not a few, and that is the only test any money decision has to pass. Monetization is open to any mechanism that passes it (fees, dues, a producer-sales cut, advertising, anything). The platform takes only what it needs to run and gives back the rest to the communities that generated it. Who is paid what, ownership, and incorporation stay open. Priority order: `product/foundation/monetization.md`.
 
-# Beta · beta runs until April 2027 · criterion roll-up: 311/505 criteria met (62%), checked 135, reviewed 138, smoked 0, PM looked 0 across 52 features, 3 red, 0 reports stale · Issues closed 163/188 (alongside, not the headline) · updated 2026-12-10 10:49 PT
+# Beta · beta runs until April 2027 · criterion roll-up: 311/505 criteria met (62%), checked 135, reviewed 138, smoked 0, PM looked 0 across 52 features, 3 red, 0 reports stale · Issues closed 163/188 (alongside, not the headline) · updated 2026-12-10 13:52 PT
 
 **The dashboard is a web page: [https://socialus-plan-dashboard.pages.dev/](https://socialus-plan-dashboard.pages.dev/)** (generated daily; also `dashboard/status-dashboard.html`). This file only points to it.
 
@@ -23,8 +23,7 @@
 
 **How fast it feels: Red** (6 member screen(s) red, 3 amber); slowest: Header → Explore [settled] 1333 ms, Creator: own Page → edit [settled] 1128 ms, Explore card → Page (member) [settled] 977 ms
 
-## Your to-do (1)
+## Your to-do (0)
 
-- P1 · Open your to-do list
 
 *Agents: the lanes are `python3 scripts/going.py --list now` (or next, considering, later); the criteria and areas are on the page.*
