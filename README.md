@@ -8,5 +8,4 @@
 
 - Where we're going: the dashboard's *Where we're going* section.
 - Principles: [PRINCIPLES.md](PRINCIPLES.md). Rulings sit inline under *Rulings* in the scenario or product doc they govern.
-- Ideas, none of them commitments: [IMAGINE.md](IMAGINE.md).
 - For agents: [CLAUDE.md](CLAUDE.md), then [STATUS.md](STATUS.md) (generated).
