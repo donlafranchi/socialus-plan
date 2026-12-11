@@ -17,7 +17,6 @@ cd "$ROOT"
   echo
   echo "- Where we're going: the dashboard's *Where we're going* section."
   echo "- Principles: [PRINCIPLES.md](PRINCIPLES.md). Rulings sit inline under *Rulings* in the scenario or product doc they govern."
-  echo "- Ideas, none of them commitments: [IMAGINE.md](IMAGINE.md)."
   echo "- For agents: [CLAUDE.md](CLAUDE.md), then [STATUS.md](STATUS.md) (generated)."
 } > README.md
 

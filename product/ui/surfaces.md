@@ -10,9 +10,9 @@ owns:
 
 # The surfaces
 
-> **Superseded in part by [`model.md`](../foundation/model.md) (2026-09-10).** The PM restated the model directly: there are no Items, and a post carries a time or it doesn't. The conflicts below are known and unfixed — this document has not yet been reconciled. Where the two disagree, `model.md` is right.
+> **Superseded in part by `model.md` (page removed) (2026-09-10).** The PM restated the model directly: there are no Items, and a post carries a time or it doesn't. The conflicts below are known and unfixed — this document has not yet been reconciled. Where the two disagree, `model.md` is right.
 
-> **One of three tracking documents**, with [`../foundation/nouns.md`](../foundation/nouns.md) (what things are) and [`../foundation/verbs.md`](../foundation/verbs.md) (what may be done to each). **Together they track what this app does and will do — not only what ships on 30 October.**
+> **One of three tracking documents**, with `../foundation/nouns.md` (page removed) (what things are) and `../foundation/verbs.md` (page removed) (what may be done to each). **Together they track what this app does and will do — not only what ships on 30 October.**
 >
 > **A screen isn't called a Page.** **Page is an entity** — an organization: a group, a business, or another organization. **A screen is a surface.** The document this replaces broke that rule throughout and said so in its own banner. Compound forms that name a screen for a specific noun — *the Item page*, *the venue page* — are the one exception and are avoided here anyway.
 >
@@ -140,7 +140,7 @@ owns:
 
 Carried forward with their ratification intact. **These bind whatever the surfaces become.**
 
-**Browse is everything.** *(Ratified 2026-09-12.)* Browse is the universal surface and carries everything the platform holds. **The default is inclusion; anything excluded needs a reason, recorded.** Stated in [`../foundation/model.md`](../foundation/model.md) § Browse is everything, which is its one home. What remains open is how a mixed result list reads and orders — never what may enter it.
+**Browse is everything.** *(Ratified 2026-09-12.)* Browse is the universal surface and carries everything the platform holds. **The default is inclusion; anything excluded needs a reason, recorded.** Stated in `../foundation/model.md` (page removed) § Browse is everything, which is its one home. What remains open is how a mixed result list reads and orders — never what may enter it.
 
 **Anonymous browse — no signup wall.** *(Ratified 2026-09-04.)* Browsing works without authentication: no redirect, no wall, **no gated or truncated result set.**
 
@@ -175,7 +175,7 @@ Carried forward with their ratification intact. **These bind whatever the surfac
 | § You · § You T1 | The `/you` row — **and read it as a defect report, not a spec** |
 | § Distance is out · § Ranking · § Location resolution · § Online is a location option · § Metro is the feed's vantage point · § The Member picks a hood and a metro at signup | § Commitments that live on these surfaces. **Full entries with their reasoning remain in `../../planning/backlog/decision-surfaces.md` (page removed)**, which is untouched |
 | § Build note — this is a default, not inheritance | `../../planning/backlog/decision-surfaces.md` (page removed) § Location is entered at creation |
-| § Venue page pattern | Not carried. The venue surface's layout lives in [`design-language.md`](design-language.md) and [`../systems/location.md`](../systems/location.md) |
+| § Venue page pattern | Not carried. The venue surface's layout lives in `design-language.md` (page removed) and `../systems/location.md` (page removed) |
 | C1–C13 capability IDs | **Not carried.** The capability table was six-thirteenths struck through and tracked nothing the tickets did not. Retired copy: `../archive/2026-09-09-nouns-surfaces-rewrite/community-platform.md` (page removed) |
 | § T2 · § T3 tier lists | **Not carried as tiers.** What survives is in § The surfaces that are coming, with the postponed reason rather than a tier letter |
 
