@@ -89,7 +89,7 @@ def unplaced(path, today):
         if not m:
             errs.append(f'{path}:{n}: an item needs its [unplaced raised=YYYY-MM-DD owner=…] marker')
         elif (today - datetime.date.fromisoformat(m.group(1))).days > UNPLACED_DAYS:
-            errs.append(f'{path}:{n}: unplaced for more than {UNPLACED_DAYS} days — place it, make it an open question, IMAGINE.md, an Issue, or delete it')
+            errs.append(f'{path}:{n}: unplaced for more than {UNPLACED_DAYS} days — place it, make it an open question, an Issue, or delete it')
     if items > UNPLACED_MAX:
         errs.append(f'{path}: {items} items, over {UNPLACED_MAX} — drain it')
     return errs

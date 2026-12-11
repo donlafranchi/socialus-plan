@@ -56,9 +56,9 @@ If the store can't be reached, say so and work from the repo docs.
 - **What is decided but not built:** `planning/` scenarios with `status: approved` (their `horizon` and `rank` order them), and the socialus-web milestones.
 - **Anything that spans the project** — open questions, which check guards which criterion, which ruling binds which tier, which risk is due — **is generated from inline markers, never maintained.** The pattern, and what it refuses: `ops-pattern/process/LIVING-DOCS.md`.
 - **What is not yet decided:** an `[open-question owner=… raised=…]` marker, inline where the question was raised — in the file its answer will change. Never a list: the index is `STATUS.md` § Open questions, generated. Grammar, placement and what closes one: `ops-pattern/process/PIPELINE.md` § Open questions; `scripts/lint.sh` enforces it.
-- **What might be built someday:** `IMAGINE.md`. Nothing there is a commitment. Scenarios may not cite it.
-- **What the product is:** `product/foundation/model.md` — the PM's own statement of the model. Every other product document answers to it; where one disagrees, the other is the thing to fix.
-- **The product model:** `product/` — nouns, verbs, surfaces, systems. Must match the code and `model.md`. If it doesn't, fix the doc in the same session you notice.
+- **What might be built someday:** parked `Later ·` issues (label `parked`); ideas without their own item sit in the ideas issue (#575). Nothing there is a commitment. Scenarios may not cite them.
+- **What the product is:** the knowledge store (`concepts` for the nouns, `guides` for principles and guidelines). Every product document answers to it; where one disagrees, the doc is the thing to fix.
+- **The product model:** `product/` — systems and needs. Must match the code and the store. If it doesn't, fix the doc in the same session you notice.
 - **What may never be broken:** the knowledge store (strength: absolute), not a file.
 - **How work moves, and what went wrong before:** `ops-pattern/process/` — `PIPELINE.md` (the five kinds), `LESSONS.md` (condensed, never just grown), `LIVING-DOCS.md` (the pattern behind the generated docs, and why authored docs are pruned). Only `process/SETUP.md` (standing up a second machine; read once per machine, never per session) lives here.
 - **The tooling:** `scripts/` is vendored from `ops-pattern`. A change to how a marker, lint or generated view works is method: make it in `ops-pattern` first, then copy the file here in the same session.
@@ -66,12 +66,12 @@ If the store can't be reached, say so and work from the repo docs.
 **A concept lives in exactly one place.** Two documents describing the same thing is how this repo has failed before, so routing it is a rule, not a preference:
 
 - **`product/` — nouns, verbs, surfaces — is the spine.** Every entry carries its own status, so one line holds both horizons: *"responses: thumbs up now, four states later."* **The future version of a thing is a status on its existing entry, never a second description somewhere else.**
-- **`IMAGINE.md` is a waiting room, not a parallel library.** It holds only ideas that do not yet have a noun, a verb, or a surface.
-- **When an idea acquires one, it moves into the spine and leaves `IMAGINE.md`.** Entries move out. They are never copied out — a copy is two descriptions, which is the thing this rule exists to prevent.
+- **The ideas issue (#575) is a waiting room, not a parallel library.** It holds only ideas that do not yet have a noun, a verb, or a surface.
+- **When an idea acquires one, it moves into the spine and is ticked off the ideas issue.** Entries move out. They are never copied out — a copy is two descriptions, which is the thing this rule exists to prevent.
 
 **`product/systems/` is depth, not a competing status.** Systems docs describe *how* a concept works. **They never state whether it ships.** The spine owns status; systems own detail. That is why they are not a fourth tracking layer and why the one-place rule does not make them redundant — they are not a second answer to the same question, they are the answer to a different one. A systems doc that starts declaring what ships has drifted, and the fix is to move that sentence to the spine, not to delete the doc.
 
-**The test: does it have a shape — a noun, a verb, or a surface? Then the spine. If not, `IMAGINE.md`.** Worked example: *responses* have a noun and a verb, so the eventual four-state design is a status line on the response entry in `nouns.md`. *The Ticketmaster thesis* has none of the three — it is a claim about a market, not a shape — so it stays in `IMAGINE.md` until something about the product gives it one.
+**The test: does it have a shape — a noun, a verb, or a surface? Then the spine. If not, the ideas issue.** Worked example: *responses* have a noun and a verb, so the eventual four-state design is a status line on the response entry in `nouns.md`. *The Ticketmaster thesis* has none of the three — it is a claim about a market, not a shape — so it stays in the ideas issue until something about the product gives it one.
 
 If a directory isn't listed here, don't read it. Anything not in the tree is not current — git history is the archive (`git log`, tag `archive-2026-09`).
 

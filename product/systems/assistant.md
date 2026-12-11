@@ -23,6 +23,5 @@ The in-app assistant is meant to become a first-class way to use SocialUs, next 
 
 Delegation and member-context tables exist since launch with no surface (`member.md` § Substrate reserved at launch for agent assistance). Nothing the member can see yet.
 
-[open-question owner=don raised=2026-11-13] What is the assistant's first job for a member: search ("find me a quiet patio"), doing things (post, RSVP), or something else? It decides which actions enter the catalog first.
 
 Related: if agent search replaces keyword search, SocialUs should be the agent for its own domain (`foundation/policy.md`, 2026-09-21), which is where the hyper-local search concept points.

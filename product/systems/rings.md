@@ -32,7 +32,6 @@ Approved for the Sacramento opening as option E of `planning/briefs/sacramento-m
 
 For Sacramento: Sacramento, Yolo, Placer and El Dorado less Tahoe, plus Sutter, Yuba, Vacaville, Dixon and western Nevada County: 114 towns, 2.76 million people, 148 zips. The change to the member list is about six rows (`socialus-web` #1101). The edge decides which zip signs up and which waits, and which Pages show (a Page's own place inside the edge, wherever its maker lives, F104.4). Nobody sees minutes, miles, a ring or a list of markets.
 
-[open-question owner=don raised=2026-11-23] Should people in towns within 75 minutes of the edge (Stockton, Lodi, Fairfield, Vallejo and more, about 48 towns) be asked once to join Sacramento or wait for their own town? The brief recommends the beta's second month, or 100 makers, whichever is first. Not approved: the zip decides, nobody picks (F103.3) stands.
 
 ## Search rings: how a search widens
 
