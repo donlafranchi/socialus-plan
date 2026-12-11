@@ -72,14 +72,6 @@ Both open and hidden signals use the same mechanism:
 
 This is new territory. Counsel and the PM must decide:
 
-[open-question owner=don raised=2026-10-08] Safety guardrails for hidden signals: privacy, membership leaking, and harm prevention
-- **Privacy model:** For hidden signals, who can ever see a holder list? (the PM and counsel only? Admins? The signal's founder?)
-- **Leaking membership:** How do we prevent hidden signal membership from leaking through counts, zip codes, or other metadata?
-- **Preventing harm:** How do we stop hidden signals from being used to coordinate harm?
-- **Moderation access:** What data can moderators see about signal holders?
-- **Data protection:** How do we protect data for sensitive categories (health, identity, politics)?
-- **Unlocking safety:** When a signal unlocks through Help, can someone game the system to unlock signals they shouldn't?
-[/open-question]
 
 ## Tiers
 
