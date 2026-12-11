@@ -658,5 +658,24 @@
    "F121.13",
    "F121.14"
   ]
+ },
+ {
+  "id": "J27",
+  "title": "Read the usage counts",
+  "role": "the PM",
+  "link": "https://socialus.org/admin/metrics",
+  "minutes": 3,
+  "launch": false,
+  "look": [
+   "Three answers show: who comes back each week, what they use, where sign-up drops off",
+   "Only counts: no names, emails or places beside any number",
+   "Signed out or as a member who isn't staff, the page doesn't open"
+  ],
+  "criteria": [
+   "F133.1",
+   "F133.2",
+   "F133.3",
+   "F133.7"
+  ]
  }
 ]
