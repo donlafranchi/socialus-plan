@@ -1,6 +1,6 @@
 > **SETTLED — do not re-raise:** wealth circulates here, it is never extracted — the many benefit, not a few, and that is the only test any money decision has to pass. Monetization is open to any mechanism that passes it (fees, dues, a producer-sales cut, advertising, anything). The platform takes only what it needs to run and gives back the rest to the communities that generated it. Who is paid what, ownership, and incorporation stay open. Priority order: `product/foundation/monetization.md`.
 
-# Beta · beta runs until April 2027 · criterion roll-up: 235/504 criteria met (47%), checked 135, reviewed 72, smoked 0, PM looked 0 across 52 features, 3 red, 0 reports stale · Issues closed 163/188 (alongside, not the headline) · updated 2026-12-11 09:36 PT
+# Beta · beta runs until April 2027 · criterion roll-up: 235/504 criteria met (47%), checked 135, reviewed 72, smoked 0, PM looked 0 across 52 features, 3 red, 0 reports stale · Issues closed 163/188 (alongside, not the headline) · updated 2026-12-11 09:44 PT
 
 **The dashboard is a web page: [https://socialus-plan-dashboard.pages.dev/](https://socialus-plan-dashboard.pages.dev/)** (generated daily; also `dashboard/status-dashboard.html`). This file only points to it.
 
@@ -16,7 +16,7 @@
 - Built since last look: 15 PRs merged, 124 criteria newly met, 49 lost, last 7 days, no look recorded yet
 - Upcoming: Now: 25 being built · Next: 19 settled · Considering: 4 · Later: 33
 - Needs your attention: 1 of 55: #1592 spec: sellers without a fixed place say where they will be next; Event end time; po…
-- What to test: Next walk-through: 3 min, as signed out (private tab). 0 of 26 done
+- What to test: Next walk-through: 3 min, as signed out (private tab). 0 of 27 done
 - Accounts, keys and APIs: 6 to set up before beta
 - Risks and deadlines: 0 due soon
 - Agent safety: 1 things agents removed or weakened
