@@ -1,12 +1,12 @@
 > **SETTLED — do not re-raise:** wealth circulates here, it is never extracted — the many benefit, not a few, and that is the only test any money decision has to pass. Monetization is open to any mechanism that passes it (fees, dues, a producer-sales cut, advertising, anything). The platform takes only what it needs to run and gives back the rest to the communities that generated it. Who is paid what, ownership, and incorporation stay open. Priority order: `product/foundation/monetization.md`.
 
-# Beta · beta runs until April 2027 · criterion roll-up: 235/504 criteria met (47%), checked 135, reviewed 72, smoked 0, PM looked 0 across 52 features, 3 red, 0 reports stale · Issues closed 163/188 (alongside, not the headline) · updated 2026-12-11 09:47 PT
+# Beta · beta runs until April 2027 · criterion roll-up: 235/504 criteria met (47%), checked 135, reviewed 72, smoked 0, PM looked 0 across 52 features, 3 red, 0 reports stale · Issues closed 163/188 (alongside, not the headline) · updated 2026-12-11 20:25 PT
 
 **The dashboard is a web page: [https://socialus-plan-dashboard.pages.dev/](https://socialus-plan-dashboard.pages.dev/)** (generated daily; also `dashboard/status-dashboard.html`). This file only points to it.
 
 ## The numbers
 
-- 🔴 build: main CI failing or unread
+- 🟢 build: main CI passing
 - 🟢 site: last deploy health run passed
 - 🔴 migrations: drift check failing or unread
 - 🔴 criteria 47%: 235 of 504 met, 3 launch-blocking unmet
@@ -21,7 +21,7 @@
 - Risks and deadlines: 0 due soon
 - Agent safety: 1 things agents removed or weakened
 
-**How fast it feels: Red** (8 member screen(s) red, 3 amber); slowest: Header → Explore [settled] 2485 ms, Creator: own Page → edit [settled] 1595 ms, You → Following list [settled] 562 ms
+**How fast it feels: Red** (7 member screen(s) red, 4 amber); slowest: Creator: own Page → edit [settled] 1645 ms, Header → Explore [settled] 1404 ms, You → Following list [settled] 444 ms
 
 ## Your to-do (0)
 
