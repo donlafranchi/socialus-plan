@@ -94,6 +94,7 @@ If a directory isn't listed here, don't read it. Anything not in the tree is not
 - A scenario's state is its frontmatter `status`: `draft` → `approved` → `building`. Shipped scenarios are deleted at sync.
 - `gates: launch` in scenario frontmatter means the beta, so the frontmatter stays as written.
 - A ticket's state is its Issue label in `socialus-web`. Tickets never live here.
+- **`parked` (the PM, 2026-12-09): an idea for later. Never build, ticket, scope or pick it up,** in any repo, whatever else it says. Feature ideas are filed in this repo as a `Later · …` Feature issue from `.github/ISSUE_TEMPLATE/parked-feature.md`: a goal, then ordered slices from the smallest useful version to the most robust. The PM promotes one slice at a time; that slice becomes its own sub-issue without `parked`, and only then enters the pipeline.
 - What is approved for build is the scenario frontmatter (`status: approved`) plus the Issues in `socialus-web`. There is no separate bridge document — one existed, restated both sources, and went wrong.
 
 ## Who does what
