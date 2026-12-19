@@ -668,6 +668,7 @@
   "launch": false,
   "look": [
    "Three answers show: who comes back each week, what they use, where sign-up drops off",
+   "The counts already hold numbers from before the first invited members arrived",
    "Only counts: no names, emails or places beside any number",
    "Signed out or as a member who isn't staff, the page doesn't open"
   ],
@@ -675,7 +676,9 @@
    "F133.1",
    "F133.2",
    "F133.3",
-   "F133.7"
+   "F133.4",
+   "F133.7",
+   "F133.8"
   ]
  }
 ]
